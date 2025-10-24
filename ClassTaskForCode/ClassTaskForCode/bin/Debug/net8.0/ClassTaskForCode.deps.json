@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ClassTaskForCode/1.0.0": {
+        "runtime": {
+          "ClassTaskForCode.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ClassTaskForCode/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

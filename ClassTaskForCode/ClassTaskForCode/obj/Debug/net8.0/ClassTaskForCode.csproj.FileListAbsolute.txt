@@ -1,0 +1,14 @@
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\bin\Debug\net8.0\ClassTaskForCode.exe
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\bin\Debug\net8.0\ClassTaskForCode.deps.json
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\bin\Debug\net8.0\ClassTaskForCode.runtimeconfig.json
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\bin\Debug\net8.0\ClassTaskForCode.dll
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\bin\Debug\net8.0\ClassTaskForCode.pdb
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\obj\Debug\net8.0\ClassTaskForCode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\obj\Debug\net8.0\ClassTaskForCode.AssemblyInfoInputs.cache
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\obj\Debug\net8.0\ClassTaskForCode.AssemblyInfo.cs
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\obj\Debug\net8.0\ClassTaskForCode.csproj.CoreCompileInputs.cache
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\obj\Debug\net8.0\ClassTaskForCode.dll
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\obj\Debug\net8.0\refint\ClassTaskForCode.dll
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\obj\Debug\net8.0\ClassTaskForCode.pdb
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\obj\Debug\net8.0\ClassTaskForCode.genruntimeconfig.cache
+C:\Users\hasan\Desktop\ClassTaskForCode\ClassTaskForCode\obj\Debug\net8.0\ref\ClassTaskForCode.dll
